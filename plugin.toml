@@ -1,0 +1,6 @@
+id = "opendock-market"
+name = "Plugin Market"
+version = "1.0.0"
+contract = "1.21"
+description = "Browse, install and remove OpenCode plugins from OpenDock inside Settings."
+capabilities = ["server-write"]
